@@ -1,0 +1,565 @@
+{
+ "hyp_10000_0.0": {
+  "trades": 230,
+  "trades_per_year": 35.9,
+  "net_pct": -7.39,
+  "ann_pct": -1.19,
+  "PF": 0.801,
+  "win_pct": 32.2,
+  "sumR": -33.17,
+  "R_per_year": -5.18,
+  "meanR": -0.1442,
+  "ci95": [
+   -0.2999,
+   0.016
+  ],
+  "max_dd_close": 8.14,
+  "max_day_dd": 0.35,
+  "risk_max": 0.35,
+  "dist_med": 4.08,
+  "spread_med": 0.304,
+  "cost_r_med": 0.0818,
+  "reasons": {
+   "SL": 135,
+   "time": 50,
+   "TP": 45
+  },
+  "by_year": {
+   "2019": {
+    "n": 112,
+    "sumR": -3.967,
+    "meanR": -0.035
+   },
+   "2020": {
+    "n": 118,
+    "sumR": -29.201,
+    "meanR": -0.247
+   }
+  },
+  "locked": true
+ },
+ "hyp_10000_0.6": {
+  "trades": 128,
+  "trades_per_year": 20.0,
+  "net_pct": -8.2,
+  "ann_pct": -1.33,
+  "PF": 0.637,
+  "win_pct": 32.8,
+  "sumR": -45.02,
+  "R_per_year": -7.02,
+  "meanR": -0.3517,
+  "ci95": [
+   -0.5604,
+   -0.1351
+  ],
+  "max_dd_close": 8.2,
+  "max_day_dd": 0.4,
+  "risk_max": 0.349,
+  "dist_med": 3.17,
+  "spread_med": 0.287,
+  "cost_r_med": 0.2775,
+  "reasons": {
+   "SL": 73,
+   "time": 28,
+   "TP": 27
+  },
+  "by_year": {
+   "2019": {
+    "n": 112,
+    "sumR": -32.36,
+    "meanR": -0.289
+   },
+   "2020": {
+    "n": 16,
+    "sumR": -12.661,
+    "meanR": -0.791
+   }
+  },
+  "locked": true
+ },
+ "hyp_25000_0.0": {
+  "trades": 534,
+  "trades_per_year": 83.3,
+  "net_pct": -7.73,
+  "ann_pct": -1.25,
+  "PF": 0.871,
+  "win_pct": 35.4,
+  "sumR": -53.16,
+  "R_per_year": -8.29,
+  "meanR": -0.0995,
+  "ci95": [
+   -0.2022,
+   0.0028
+  ],
+  "max_dd_close": 8.28,
+  "max_day_dd": 0.35,
+  "risk_max": 0.35,
+  "dist_med": 4.92,
+  "spread_med": 0.337,
+  "cost_r_med": 0.0721,
+  "reasons": {
+   "SL": 300,
+   "time": 130,
+   "TP": 104
+  },
+  "by_year": {
+   "2019": {
+    "n": 112,
+    "sumR": -3.967,
+    "meanR": -0.035
+   },
+   "2020": {
+    "n": 155,
+    "sumR": -33.049,
+    "meanR": -0.213
+   },
+   "2021": {
+    "n": 127,
+    "sumR": 2.679,
+    "meanR": 0.021
+   },
+   "2022": {
+    "n": 125,
+    "sumR": -10.753,
+    "meanR": -0.086
+   },
+   "2023": {
+    "n": 15,
+    "sumR": -8.067,
+    "meanR": -0.538
+   }
+  },
+  "locked": true
+ },
+ "hyp_25000_0.6": {
+  "trades": 223,
+  "trades_per_year": 34.8,
+  "net_pct": -8.2,
+  "ann_pct": -1.33,
+  "PF": 0.681,
+  "win_pct": 32.7,
+  "sumR": -69.36,
+  "R_per_year": -10.82,
+  "meanR": -0.311,
+  "ci95": [
+   -0.4695,
+   -0.1444
+  ],
+  "max_dd_close": 8.2,
+  "max_day_dd": 0.37,
+  "risk_max": 0.347,
+  "dist_med": 4.05,
+  "spread_med": 0.3,
+  "cost_r_med": 0.2323,
+  "reasons": {
+   "SL": 128,
+   "time": 51,
+   "TP": 44
+  },
+  "by_year": {
+   "2019": {
+    "n": 112,
+    "sumR": -32.36,
+    "meanR": -0.289
+   },
+   "2020": {
+    "n": 111,
+    "sumR": -37.0,
+    "meanR": -0.333
+   }
+  },
+  "locked": true
+ },
+ "hyp_50000_0.0": {
+  "trades": 839,
+  "trades_per_year": 130.9,
+  "net_pct": -0.82,
+  "ann_pct": -0.13,
+  "PF": 0.985,
+  "win_pct": 36.7,
+  "sumR": -49.19,
+  "R_per_year": -7.67,
+  "meanR": -0.0586,
+  "ci95": [
+   -0.1391,
+   0.0248
+  ],
+  "max_dd_close": 6.13,
+  "max_day_dd": 0.34,
+  "risk_max": 0.349,
+  "dist_med": 5.58,
+  "spread_med": 0.35,
+  "cost_r_med": 0.0662,
+  "reasons": {
+   "SL": 453,
+   "time": 219,
+   "TP": 167
+  },
+  "by_year": {
+   "2019": {
+    "n": 112,
+    "sumR": -3.967,
+    "meanR": -0.035
+   },
+   "2020": {
+    "n": 155,
+    "sumR": -33.049,
+    "meanR": -0.213
+   },
+   "2021": {
+    "n": 127,
+    "sumR": 2.679,
+    "meanR": 0.021
+   },
+   "2022": {
+    "n": 125,
+    "sumR": -10.753,
+    "meanR": -0.086
+   },
+   "2023": {
+    "n": 106,
+    "sumR": -16.715,
+    "meanR": -0.158
+   },
+   "2024": {
+    "n": 140,
+    "sumR": -12.84,
+    "meanR": -0.092
+   },
+   "2025": {
+    "n": 74,
+    "sumR": 25.453,
+    "meanR": 0.344
+   }
+  },
+  "locked": false
+ },
+ "hyp_50000_0.6": {
+  "trades": 485,
+  "trades_per_year": 75.7,
+  "net_pct": -8.02,
+  "ann_pct": -1.3,
+  "PF": 0.755,
+  "win_pct": 34.6,
+  "sumR": -119.4,
+  "R_per_year": -18.63,
+  "meanR": -0.2462,
+  "ci95": [
+   -0.3552,
+   -0.1381
+  ],
+  "max_dd_close": 8.02,
+  "max_day_dd": 0.36,
+  "risk_max": 0.343,
+  "dist_med": 4.74,
+  "spread_med": 0.334,
+  "cost_r_med": 0.2002,
+  "reasons": {
+   "SL": 271,
+   "time": 116,
+   "TP": 98
+  },
+  "by_year": {
+   "2019": {
+    "n": 112,
+    "sumR": -32.36,
+    "meanR": -0.289
+   },
+   "2020": {
+    "n": 155,
+    "sumR": -52.733,
+    "meanR": -0.34
+   },
+   "2021": {
+    "n": 127,
+    "sumR": -15.177,
+    "meanR": -0.12
+   },
+   "2022": {
+    "n": 91,
+    "sumR": -19.126,
+    "meanR": -0.21
+   }
+  },
+  "locked": true
+ },
+ "placebo_10000_0.0": {
+  "trades": 222,
+  "trades_per_year": 34.6,
+  "net_pct": -7.97,
+  "ann_pct": -1.29,
+  "PF": 0.778,
+  "win_pct": 34.2,
+  "sumR": -31.25,
+  "R_per_year": -4.88,
+  "meanR": -0.1408,
+  "ci95": [
+   -0.2956,
+   0.0184
+  ],
+  "max_dd_close": 8.04,
+  "max_day_dd": 0.35,
+  "risk_max": 0.349,
+  "dist_med": 3.64,
+  "spread_med": 0.307,
+  "cost_r_med": 0.0961,
+  "reasons": {
+   "SL": 134,
+   "time": 47,
+   "TP": 41
+  },
+  "by_year": {
+   "2019": {
+    "n": 92,
+    "sumR": -20.597,
+    "meanR": -0.224
+   },
+   "2020": {
+    "n": 124,
+    "sumR": -7.035,
+    "meanR": -0.057
+   },
+   "2021": {
+    "n": 6,
+    "sumR": -3.62,
+    "meanR": -0.603
+   }
+  },
+  "locked": true
+ },
+ "placebo_10000_0.6": {
+  "trades": 69,
+  "trades_per_year": 10.8,
+  "net_pct": -8.01,
+  "ann_pct": -1.29,
+  "PF": 0.418,
+  "win_pct": 27.5,
+  "sumR": -35.75,
+  "R_per_year": -5.58,
+  "meanR": -0.5181,
+  "ci95": [
+   -0.7841,
+   -0.2313
+  ],
+  "max_dd_close": 8.01,
+  "max_day_dd": 0.41,
+  "risk_max": 0.35,
+  "dist_med": 2.61,
+  "spread_med": 0.294,
+  "cost_r_med": 0.3376,
+  "reasons": {
+   "SL": 46,
+   "TP": 12,
+   "time": 11
+  },
+  "by_year": {
+   "2019": {
+    "n": 69,
+    "sumR": -35.749,
+    "meanR": -0.518
+   }
+  },
+  "locked": true
+ },
+ "placebo_25000_0.0": {
+  "trades": 398,
+  "trades_per_year": 62.1,
+  "net_pct": -7.5,
+  "ann_pct": -1.21,
+  "PF": 0.814,
+  "win_pct": 33.7,
+  "sumR": -55.07,
+  "R_per_year": -8.59,
+  "meanR": -0.1384,
+  "ci95": [
+   -0.2543,
+   -0.0199
+  ],
+  "max_dd_close": 8.03,
+  "max_day_dd": 0.35,
+  "risk_max": 0.349,
+  "dist_med": 3.92,
+  "spread_med": 0.344,
+  "cost_r_med": 0.0907,
+  "reasons": {
+   "SL": 243,
+   "TP": 78,
+   "time": 77
+  },
+  "by_year": {
+   "2019": {
+    "n": 92,
+    "sumR": -20.597,
+    "meanR": -0.224
+   },
+   "2020": {
+    "n": 124,
+    "sumR": -7.035,
+    "meanR": -0.057
+   },
+   "2021": {
+    "n": 118,
+    "sumR": -15.411,
+    "meanR": -0.131
+   },
+   "2022": {
+    "n": 64,
+    "sumR": -12.031,
+    "meanR": -0.188
+   }
+  },
+  "locked": true
+ },
+ "placebo_25000_0.6": {
+  "trades": 219,
+  "trades_per_year": 34.2,
+  "net_pct": -8.1,
+  "ann_pct": -1.31,
+  "PF": 0.668,
+  "win_pct": 33.8,
+  "sumR": -71.33,
+  "R_per_year": -11.13,
+  "meanR": -0.3257,
+  "ci95": [
+   -0.4823,
+   -0.1635
+  ],
+  "max_dd_close": 8.1,
+  "max_day_dd": 0.37,
+  "risk_max": 0.35,
+  "dist_med": 3.65,
+  "spread_med": 0.307,
+  "cost_r_med": 0.2701,
+  "reasons": {
+   "SL": 131,
+   "time": 47,
+   "TP": 41
+  },
+  "by_year": {
+   "2019": {
+    "n": 92,
+    "sumR": -46.002,
+    "meanR": -0.5
+   },
+   "2020": {
+    "n": 124,
+    "sumR": -24.359,
+    "meanR": -0.196
+   },
+   "2021": {
+    "n": 3,
+    "sumR": -0.974,
+    "meanR": -0.325
+   }
+  },
+  "locked": true
+ },
+ "placebo_50000_0.0": {
+  "trades": 677,
+  "trades_per_year": 105.6,
+  "net_pct": -7.83,
+  "ann_pct": -1.26,
+  "PF": 0.8,
+  "win_pct": 33.4,
+  "sumR": -73.74,
+  "R_per_year": -11.5,
+  "meanR": -0.1089,
+  "ci95": [
+   -0.2014,
+   -0.0132
+  ],
+  "max_dd_close": 8.12,
+  "max_day_dd": 0.34,
+  "risk_max": 0.344,
+  "dist_med": 4.27,
+  "spread_med": 0.347,
+  "cost_r_med": 0.0863,
+  "reasons": {
+   "SL": 404,
+   "TP": 147,
+   "time": 126
+  },
+  "by_year": {
+   "2019": {
+    "n": 92,
+    "sumR": -20.597,
+    "meanR": -0.224
+   },
+   "2020": {
+    "n": 124,
+    "sumR": -7.035,
+    "meanR": -0.057
+   },
+   "2021": {
+    "n": 118,
+    "sumR": -15.411,
+    "meanR": -0.131
+   },
+   "2022": {
+    "n": 131,
+    "sumR": -15.896,
+    "meanR": -0.121
+   },
+   "2023": {
+    "n": 111,
+    "sumR": -0.517,
+    "meanR": -0.005
+   },
+   "2024": {
+    "n": 101,
+    "sumR": -14.281,
+    "meanR": -0.141
+   }
+  },
+  "locked": true
+ },
+ "placebo_50000_0.6": {
+  "trades": 387,
+  "trades_per_year": 60.4,
+  "net_pct": -8.06,
+  "ann_pct": -1.3,
+  "PF": 0.661,
+  "win_pct": 33.3,
+  "sumR": -121.65,
+  "R_per_year": -18.98,
+  "meanR": -0.3143,
+  "ci95": [
+   -0.4322,
+   -0.192
+  ],
+  "max_dd_close": 8.06,
+  "max_day_dd": 0.35,
+  "risk_max": 0.349,
+  "dist_med": 3.86,
+  "spread_med": 0.34,
+  "cost_r_med": 0.2496,
+  "reasons": {
+   "SL": 234,
+   "time": 77,
+   "TP": 76
+  },
+  "by_year": {
+   "2019": {
+    "n": 92,
+    "sumR": -46.002,
+    "meanR": -0.5
+   },
+   "2020": {
+    "n": 124,
+    "sumR": -24.359,
+    "meanR": -0.196
+   },
+   "2021": {
+    "n": 118,
+    "sumR": -35.227,
+    "meanR": -0.299
+   },
+   "2022": {
+    "n": 53,
+    "sumR": -16.062,
+    "meanR": -0.303
+   }
+  },
+  "locked": true
+ }
+}
